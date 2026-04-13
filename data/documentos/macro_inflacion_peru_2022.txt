@@ -1,0 +1,62 @@
+MACROCONSULT — INFORME ECONÓMICO
+Inflación en el Perú: Causas, Impacto y Perspectivas 2022-2023
+Diciembre 2022
+
+RESUMEN EJECUTIVO
+
+La inflación peruana alcanzó su nivel más alto en las últimas tres décadas durante 2022, llegando al 8.5% anual en Lima Metropolitana. Este informe analiza las causas estructurales y coyunturales del fenómeno, su impacto diferenciado por sector y quintil de ingreso, y las perspectivas para el período 2023-2024.
+
+Las principales causas identificadas son: (i) presiones de oferta global derivadas del conflicto bélico en Europa del Este, que elevó los precios internacionales de combustibles y alimentos; (ii) depreciación del tipo de cambio en torno al 10% durante el primer semestre; (iii) interrupciones en cadenas de suministro con rezago post-pandemia; y (iv) incrementos en tarifas de servicios públicos.
+
+SECCIÓN 1: CONTEXTO Y MEDICIÓN
+
+El Índice de Precios al Consumidor (IPC) de Lima registró un crecimiento de 8.46% en diciembre de 2022 respecto al mismo período del año anterior, la cifra más alta desde 1996. A nivel nacional, la inflación fue de 8.52%, con heterogeneidad regional significativa: ciudades del sur como Cusco y Puno registraron inflaciones superiores al 10%, mientras que ciudades de la costa norte se mantuvieron entre 7-8%.
+
+La inflación subyacente, que excluye alimentos y energía, se ubicó en 5.2%, indicando que las presiones inflacionarias se extendieron más allá de los componentes volátiles, incorporándose a la estructura de costos de la economía.
+
+SECCIÓN 2: CAUSAS IDENTIFICADAS
+
+2.1 Factores Externos
+El conflicto bélico entre Rusia y Ucrania generó un shock de oferta global en commodities energéticos y agrícolas. El precio del petróleo WTI promedió USD 94.4 por barril en 2022, un incremento del 41% respecto a 2021. El trigo, del que Perú importa aproximadamente el 70% de su consumo, aumentó 25% en precios internacionales.
+
+2.2 Tipo de Cambio
+El sol peruano se depreció frente al dólar en un contexto de incertidumbre política interna y fortalecimiento global del dólar. La depreciación acumulada fue de 9.8% en el primer semestre de 2022, lo que trasladó presiones inflacionarias a través de bienes transables.
+
+2.3 Cadenas de Suministro
+Los costos de flete marítimo, aunque en descenso desde su pico en septiembre 2021, mantuvieron niveles históricamente elevados durante el primer semestre de 2022. El costo de un contenedor de 40 pies en la ruta Asia-Perú promedió USD 6,800, frente a USD 1,800 en 2019.
+
+SECCIÓN 3: IMPACTO SECTORIAL
+
+3.1 Alimentación
+El rubro Alimentos y Bebidas presentó la mayor inflación sectorial: 10.2% anual. Los productos más afectados fueron aceites y grasas (+38%), harinas (+22%), pan (+18%) y carnes de aves (+15%). Este rubro representa el 28% del presupuesto familiar promedio, con mayor peso en quintiles de menor ingreso (hasta 40%).
+
+3.2 Transporte y Combustibles
+El rubro Transporte aumentó 9.8%, impulsado por el precio de los combustibles. La gasolina premium aumentó 28% durante el año, aunque los subsidios del gobierno amortiguaron parcialmente el impacto.
+
+3.3 Vivienda y Servicios
+Tarifas eléctricas aumentaron 12% tras el reajuste tarifario de julio 2022. Gas doméstico: +18%. Agua potable: +6%.
+
+SECCIÓN 4: IMPACTO POR NIVEL SOCIOECONÓMICO
+
+La inflación tiene un impacto regresivo significativo. Mientras el quintil de mayor ingreso enfrenta una inflación efectiva cercana al 7.2% (dada la mayor ponderación de servicios), el quintil de menor ingreso experimenta una inflación efectiva de 10.8%, debido a la mayor participación de alimentos en su canasta de consumo.
+
+Se estima que el deterioro del poder adquisitivo equivale a una pérdida de ingreso real de 2.5 a 3 puntos porcentuales para los hogares del primer quintil.
+
+SECCIÓN 5: RESPUESTA DE POLÍTICA ECONÓMICA
+
+El Banco Central de Reserva del Perú (BCRP) elevó la tasa de referencia de 2.5% a 7.75% entre enero y diciembre de 2022, en la campaña de ajuste monetario más agresiva de su historia moderna. El efecto sobre la inflación comenzó a manifestarse en el último trimestre.
+
+El gobierno implementó medidas fiscales de corto plazo: reducción temporal del ISC a combustibles, bono extraordinario de S/ 270 para familias vulnerables, y ampliación del programa Qali Warma.
+
+SECCIÓN 6: PERSPECTIVAS 2023
+
+Macroconsult proyecta una desaceleración de la inflación hacia el rango 5-6% para finales de 2023, condicionada a: (i) estabilización de precios internacionales de commodities; (ii) efecto rezagado del ajuste monetario del BCRP; (iii) estabilización cambiaria.
+
+Los principales riesgos al alza son: nuevas disrupciones geopolíticas, episodios de El Niño con impacto en producción agrícola, y persistencia de incertidumbre política interna.
+
+CONCLUSIONES
+
+La inflación de 2022 representa el episodio más severo en 25 años y refleja la confluencia de factores externos e internos. La respuesta del BCRP ha sido apropiada en dirección y magnitud. El impacto sobre hogares de menores ingresos es la principal preocupación de política, dado el carácter regresivo del fenómeno. Se recomienda mantener el apoyo fiscal focalizado mientras persistan las presiones inflacionarias sobre alimentos básicos.
+
+Autores: Equipo de Análisis Económico, Macroconsult
+Contacto: economia@macroconsult.pe
